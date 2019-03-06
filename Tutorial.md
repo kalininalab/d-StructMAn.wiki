@@ -1,5 +1,5 @@
 # Step 1: Input preparation
-The standard input format of structman is called [smlf file format](https://github.com/sanjaysrikakulam/structman/wiki/Simple-Mutation-List-Format-(.smlf)). It is a tab or space separated text file format containing the proteomic positions to be mapped and analyzed by structman.
+The standard input format of structman is called [simple mutation list format (.smlf)](https://github.com/sanjaysrikakulam/structman/wiki/Simple-Mutation-List-Format-(.smlf)). It is a tab or space separated text file format containing the proteomic positions to be mapped and analyzed by structman.
 
 A simple example would be:
 
