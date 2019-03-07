@@ -21,13 +21,13 @@ A simple example would be:
 StructMAn is a fully automated algorithmic pipeline. Only one command is needed in order to process one input dataset:
 
      ./structman.py
-or, if the input file is not inside the designated input folder:
+or, if the input file is not inside the [designated input folder](https://github.com/sanjaysrikakulam/structman/wiki/Input-folder):
 
      ./structman.py -i [path to the input file]
 
 ## Step 3: Enjoying the Results
 
-The results are written into the designated output folder.
+The results are written into the [designated output folder](https://github.com/sanjaysrikakulam/structman/wiki/Output-folder).
 There are four default output files:
 1. the classification table
 2. the statistics file
