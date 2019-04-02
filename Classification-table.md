@@ -1,5 +1,5 @@
 The classification table is the main output file StructMAn produces. It is a tab-separated table file. Each row represents the computed results around one amino acid position of one queried protein. In the following all its columns are explained:
-1. Uniprot-Ac
+1. # Uniprot-Ac
 contains the [Uniprot accession ID](https://www.uniprot.org/help/accession_numbers) of the query protein.
 
 2. Uniprot Id
