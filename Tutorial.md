@@ -28,7 +28,6 @@ or, if the input file is not inside the [designated input folder](https://github
 ## Step 3: Enjoying the Results
 
 The results are written into the [designated output folder](https://github.com/sanjaysrikakulam/structman/wiki/Output-folder).
-There are four default output files:
+There are two default output files:
 1. the classification table
 2. the statistics file
-3. 2 types of class distribution files
