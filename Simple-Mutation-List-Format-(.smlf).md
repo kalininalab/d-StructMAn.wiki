@@ -23,7 +23,7 @@ for example:
 `#effect:0.773`
 
 ### Example:
-    P03023	T329P		other
+    P03023	T329		other
     TP03023
     O88425		Mouse
     P03023	T329E		damaging,#count:3
@@ -32,7 +32,7 @@ for example:
     P03023	T329R		other
     Q9Q288	P1L		other
     Q9Q288	P1H		other
-    Q9Q288	Q2E		other
+    Q9Q288	Q2		other
     Q9Q288-2	I3L		other
     Q9Q288-2	I3N	Human	other
     NP_056480	V13	Human	damaging
