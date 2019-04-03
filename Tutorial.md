@@ -30,4 +30,4 @@ or, if the input file is not inside the [designated input folder](https://github
 The results are written into the [designated output folder](https://github.com/sanjaysrikakulam/structman/wiki/Input-and-Output-folder).
 There are two default output files:
 1. the [classification table](https://github.com/sanjaysrikakulam/structman/wiki/Classification-table) 
-2. the statistics file
+2. the [statistics file](https://github.com/sanjaysrikakulam/structman/wiki/Statistics-file)
