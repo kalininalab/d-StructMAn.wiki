@@ -35,4 +35,4 @@ for example:
     Q9Q288	Q2		other
     Q9Q288-2	I3L		other
     Q9Q288-2	I3N	Human	other
-    NP_056480	V13	Human	damaging
+    NP_056480	X13	Human	damaging
