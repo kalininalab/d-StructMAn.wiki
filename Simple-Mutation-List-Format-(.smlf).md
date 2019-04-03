@@ -18,7 +18,7 @@ The second one letter amino acid code can be used to annotate a amino acid subst
 In this column one can deliver any string representing a species. The results later will be structured by the given species Id.
 ### 4. Tag column
 In this column one can add arbitrary tags to the position. One can add any number of tags separated by `,`. The results later will be structured by all given tags. Further one can give tags in the form of values, using the following scheme:  
-`#[tag_name]:[value]`
+`#[tag_name]:[value]`  
 for example:  
 `#effect:0.773`
 
