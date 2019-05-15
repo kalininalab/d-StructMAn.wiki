@@ -4,7 +4,7 @@ The standard input format of structman is called [simple mutation list format (.
 A simple example would be:
 
     P03023	T329P		other
-    TP03023	T329H		damaging
+    P03023	T329H		damaging
     P03023	T329E		damaging
     P03023	T329Q		damaging
     P03023	T329K		damaging
