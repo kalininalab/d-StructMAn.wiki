@@ -30,7 +30,7 @@ contains a simplified version of 8.
 contains a score representing the confidence of the annotated structural classification, based on the amount and quality of mapped structures and of the ambiguity of the structural classifications of the individual mappings.
 
 ### 11. Secondary Structure
-contains the secondary structure assignment of the queried position performed by DSSP [REF].
+contains the secondary structure assignment of the queried position performed by [DSSP](https://academic.oup.com/nar/article/43/D1/D364/2435537).
 
 ### 12. Recommended Structure
 contains the [PDB-ID](https://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html) and the chain identifier of the recommended structure, which is the structure, chosen by StructMAn to best represent the structural neighborhood of the queried position.
