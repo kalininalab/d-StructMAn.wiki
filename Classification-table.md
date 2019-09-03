@@ -1,4 +1,4 @@
-The classification table is the main output file StructMAn produces. It is a tab-separated table file. Each row represents the computed results around one amino acid position of one queried protein. In the following all its columns are explained:
+The **classification table** is the main output file StructMAn produces. It is a tab-separated table file. Each row represents the computed results around one amino acid position of one queried protein. In the following all its columns are explained:
 ### 1. Uniprot-Ac
 contains the [Uniprot accession ID](https://www.uniprot.org/help/accession_numbers) of the query protein.
 
@@ -33,22 +33,22 @@ contains a score representing the confidence of the annotated structural classif
 contains the secondary structure assignment of the queried position performed by [DSSP](https://academic.oup.com/nar/article/43/D1/D364/2435537).
 
 ### 12. Recommended Structure
-contains the [PDB-ID](https://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html) and the chain identifier of the recommended structure, which is the structure, chosen by StructMAn to best represent the structural neighborhood of the queried position.
+contains the [PDB-ID](https://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html) and the chain identifier of the recommended structure, which is the structure chosen by StructMAn to best represent the structural neighborhood of the queried position.
 
 ### 13. Sequence-ID
-contains the sequence identity between the sequence of the recommended structure and the query protein.
+contains the percent sequence identity between the sequence of the recommended structure and the query protein.
 
 ### 14. Coverage
-contains the the fraction of the sequence of the query protein covered by the recommended structure.
+contains the the fraction of the sequence of the query protein covered by the recommended structure when the sequences of the query protein and the structurally resolved protein are alighned.
  
 ### 15. Resolution
 contains the [resolution](https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/resolution) of the recommended structure.
 
 ### 16. Max Seq Id Structure
-contains the [PDB-ID](https://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html) and the chain identifier of the structure, which has the highest sequence identity of all mapped structures.
+contains the [PDB-ID](https://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html) and the chain identifier of the structure, which has the highest sequence identity of all structures where the queried residue can be mapped.
 
 ### 17. Max Sequence-ID
-contains the sequence identity between the sequence of the maximal sequence identity structure and the query protein.
+contains the percent sequence identity between the sequence of the maximal sequence identity structure and the query protein.
 
 ### 18. Max Seq Id Coverage
 contains the the fraction of the sequence of the query protein covered by the maximal sequence identity structure.
