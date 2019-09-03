@@ -1,5 +1,5 @@
 ## Step 1: Input preparation
-The standard input format of structman is called [simple mutation list format (.smlf)](https://github.com/sanjaysrikakulam/structman/wiki/Simple-Mutation-List-Format-(.smlf)). It is a tab or space separated text file format containing the proteomic positions to be mapped and analyzed by structman.
+The standard input format of StructMAn is called [simple mutation list format (.smlf)](https://github.com/sanjaysrikakulam/structman/wiki/Simple-Mutation-List-Format-(.smlf)). It is a tab or space separated text file format containing the proteomic positions to be mapped and analyzed by StructMAn.
 
 A simple example would be:
 
@@ -19,7 +19,7 @@ A simple example would be:
 
 ## Step 2: Running StructMAn
 
-StructMAn is a fully automated algorithmic pipeline. Only one command is needed in order to process one input dataset:
+StructMAn is a fully automated pipeline. Only one command is needed in order to process one input dataset:
 
      ./structman.py
 or, if the input file is not inside the [designated input folder](https://github.com/sanjaysrikakulam/structman/wiki/Input-and-Output-folder):
