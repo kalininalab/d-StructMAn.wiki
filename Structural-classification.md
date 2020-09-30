@@ -10,4 +10,4 @@ If a position can be placed into two classes (e.g. the amino acid is closer than
 ### 4. Unmapped classes
 For all queried positions for which no structure could be mapped StructMAn uses [IUPred2A](https://academic.oup.com/nar/article/46/W1/W329/5026265) in order to distinguish between positions predicted to lie in a disordered region of the protein or to lie in a globular region of the protein. Whereas only the in first case StructMAn produces a classification in the form as **Disorder**ed positions.
 
-![Classification scheme](file:///home/agress/Downloads/simple_classification.png)
+![Classification scheme](images/simple_classification.png)
