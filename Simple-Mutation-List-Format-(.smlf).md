@@ -21,16 +21,16 @@ for example:
 `#effect:0.773`
 
 ### Example:
-    P03023	T329		other
+    P03023	T329	other
     TP03023
-    O88425		Mouse
-    P03023	T329E		damaging,#count:3
-    P03023	T329Q		damaging,#count:2
-    P03023	T329K		damaging,#count:4
-    P03023	T329R		other
-    Q9Q288	P1L		other
-    Q9Q288	P1H		other
-    Q9Q288	Q2		other
-    Q9Q288-2	I3L		other
-    Q9Q288-2	I3N	Human	other
-    NP_056480	X13	Human	damaging
+    O88425		
+    P03023	T329E	damaging,#count:3
+    P03023	T329Q	damaging,#count:2
+    P03023	T329K	damaging,#count:4
+    P03023	T329R	other
+    Q9Q288	P1L	other
+    Q9Q288	P1H	other
+    Q9Q288	Q2	other
+    Q9Q288-2	I3L	other
+    Q9Q288-2	I3N	other
+    NP_056480	X13	damaging
