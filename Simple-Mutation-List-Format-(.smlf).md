@@ -1,5 +1,5 @@
-The **simple mutation list format** is the default input format for StructMAn. It is a space or tab separated text file format.
-It consists of four columns:
+The **simple mutation list format** is the default input format for StructMAn. It is a space or tab-separated text file format.
+It consists of three columns:
 ### 1. Protein Id column
 The first columns has to contain one of the following protein Ids encoding the query protein.
 1. [Uniprot-AC](https://www.uniprot.org/help/accession_numbers)
@@ -10,14 +10,12 @@ The position column has to be of the following format:
 `[One letter amino acid code][Integer value][One letter amino acid code]`
 The first one letter code represents the amino acid of the given position in the wild type. The correctness of this is checked by StructMAn and is replaced if necessary. One can also just give an `X`, the correct amino acid will then be looked up.  
 The integer value represents the index of the query position in the given query protein sequence.  
-The second one letter amino acid code can be used to annotate a amino acid substitution of given position and represents the amino acid in the mutated sequence. This is optional, it can be left empty if only the position independent from any amino acid substitutions should be annotated.  
+The second one-letter amino acid code can be used to annotate an amino acid substitution of a given position and represents the amino acid in the mutated sequence. This is optional, it can be left empty if only the position independent from any amino acid substitutions should be annotated.  
   
 **The whole second column can be left empty, resulting in StructMAn to annotate all positions of the query protein.**
 
-### 3. Species Id column
-In this column one can deliver any string representing a species. The results later will be aggregated by the given species Id.
-### 4. Tag column
-In this column one can add arbitrary tags for the position. One can add any number of tags separated by `,`. The results later will be aggregated by all given tags. Further one can give tags in the form of values, using the following scheme:  
+### 3. Tag column
+In this column, one can add arbitrary tags for the position. One can add any number of tags separated by `,`. The results later will be aggregated by all given tags. Further one can give tags in the form of values, using the following scheme:  
 `#[tag_name]:[value]`  
 for example:  
 `#effect:0.773`
