@@ -3,19 +3,19 @@ The standard input format of StructMAn is called [simple mutation list format (.
 
 A simple example would be:
 
-    P42212	H197P		#effect:0.15027231,damaging
-    P42212	E211K		#effect:0.139314175,damaging
-    P42212	G89S		#effect:0.138267339,damaging
-    P42212	G89A		#effect:0.128775954,damaging
-    P42212	L51Q		#effect:0.125059903,damaging
-    P42212	Q182P		#effect:0.110399127,damaging
-    P42212	H215P		#effect:0.099654973,damaging
-    Q9Q288	P1L		other
-    Q9Q288	P1H		other
-    Q9Q288	Q2E		other
-    Q9Q288	I3L		other
-    Q9Q288	I3N		other
-    Q9Q288	I3S		damaging
+    P42212	H197P	#effect:0.15027231,damaging
+    P42212	E211K	#effect:0.139314175,damaging
+    P42212	G89S	#effect:0.138267339,damaging
+    P42212	G89A	#effect:0.128775954,damaging
+    P42212	L51Q	#effect:0.125059903,damaging
+    P42212	Q182P	#effect:0.110399127,damaging
+    P42212	H215P	#effect:0.099654973,damaging
+    Q9Q288	P1L	other
+    Q9Q288	P1H	other
+    Q9Q288	Q2E	other
+    Q9Q288	I3L	other
+    Q9Q288	I3N	other
+    Q9Q288	I3S	damaging
 
 ## Step 2: Running StructMAn
 
