@@ -5,7 +5,7 @@ StructMAn is a computational pipeline for the automatized structural annotation 
 ![Pipeline structure](images/pipeline.png)  
 Each of the major steps is described in more detail on their own page:
 * [Preprocessing](https://github.com/sanjaysrikakulam/structman/wiki/Preprocessing)
-* Structure search
-* Alignment
-* Structural analysis
+* [Structure search](https://github.com/sanjaysrikakulam/structman/wiki/Structure-search)
+* [Alignment](https://github.com/sanjaysrikakulam/structman/wiki/Alignment)
+* [Structural analysis](https://github.com/sanjaysrikakulam/structman/wiki/Structural-analysis)
 * [Structural classification](https://github.com/sanjaysrikakulam/structman/wiki/Structural-classification)
