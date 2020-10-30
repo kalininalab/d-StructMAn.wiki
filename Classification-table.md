@@ -23,6 +23,5 @@ The **classification table** is the main output file StructMAn produces. It is a
 | Max Seq Id Structure | Contains the [PDB-ID](https://www.rcsb.org/pdb/staticHelp.do?p=help/advancedsearch/pdbIDs.html) and the chain identifier of the structure, which has the highest sequence identity of all structures where the queried residue can be mapped. |
 | Max Sequence-ID | Contains the percent sequence identity between the sequence of the maximal sequence identity structure and the query protein. |
 | Max Seq Id Coverage | Contains the fraction of the sequence of the query protein covered by the maximal sequence identity structure. |
-| Max Seq Id Resolution | Contains the [resolution](https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/resolution) of the
-maximal sequence identity structure. |
+| Max Seq Id Resolution | Contains the resolution of the maximal sequence identity structure. |
 | Amount of mapped structures | Contains the total number of all structures, where the queried position could be mapped to. |
