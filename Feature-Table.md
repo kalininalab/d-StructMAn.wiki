@@ -35,33 +35,33 @@ The **features table** is an additional file StructMAn produces. It is a tab-sep
 | Small change | Boolean denoting a change in the small class of the substitution. |
 | Tiny change | Boolean denoting a change in the tiny class of the substitution. |
 | Total change | The sum of all class changes of the substitution. |
-| B Factor | |
-| AbsoluteCentrality | |
-| LengthNormalizedCentrality | |
-| MinMaxNormalizedCentrality | |
-| AbsoluteCentralityWithNegative | |
-| LengthNormalizedCentralityWithNegative | |
-| MinMaxNormalizedCentralityWithNegative | |
-| AbsoluteComplexCentrality | |
-| LengthNormalizedComplexCentrality | |
-| MinMaxNormalizedComplexCentrality | |
-| AbsoluteComplexCentralityWithNegative | |
-| LengthNormalizedComplexCentralityWithNegative | |
-| MinMaxNormalizedComplexCentralityWithNegative | |
-| Intra_SSBOND_Propensity | |
-| Inter_SSBOND_Propensity | |
-| Intra_Link_Propensity | |
-| Inter_Link_Propensity | |
-| CIS_Conformation_Propensity | |
-| CIS_Follower_Propensity | |
-| Inter Chain Median KD | |
-| Inter Chain Distance Weighted KD | |
-| Inter Chain Median RSA | |
-| Inter Chain Distance Weighted RSA | |
-| Intra Chain Median KD | |
-| Intra Chain Distance Weighted KD | |
-| Intra Chain Median RSA | |
-| Intra Chain Distance Weighted RSA | |
-| [neighbor, short, long, ligand, ion, metal, Protein, DNA, RNA, Peptide] score | |
-| [neighbor, short, long, ligand, ion, metal, Protein, DNA, RNA, Peptide] degree | |
-| [neighbor, short, long, ligand, ion, metal, Protein, DNA, RNA, Peptide] H-bond score | |
+| B Factor | Aggregated b factor value. |
+| AbsoluteCentrality | Aggregated network centrality value of all mapped residues. The centrality values are calculated from the residue interaction network of the chain of the mapped residue isolated from possible other chains given in the structure. |
+| LengthNormalizedCentrality | Aggregated length normalized centrality value of all mapped residues. The centrality values are normalized by the size of the chain of the mapped residue. |
+| MinMaxNormalizedCentrality | Aggregated min-max-normalized centrality value of all mapped residues. The centrality values are normalized by a scale based on the maximal and minimal network centrality values of all residues of the chain of the mapped residue. |
+| AbsoluteCentralityWithNegative | Same as __AbsoluteCentrality__, but the residue interaction networks include negative edges. |
+| LengthNormalizedCentralityWithNegative | Same as __LengthNormalizedCentrality__, but the residue interaction networks include negative edges. |
+| MinMaxNormalizedCentralityWithNegative | Same as __MinMaxNormalizedCentrality__, but the residue interaction networks include negative edges. |
+| AbsoluteComplexCentrality | Aggregated network centrality value of all mapped residues. The centrality values are calculated from the residue interaction network of all chains given in the structure. |
+| LengthNormalizedComplexCentrality | Aggregated length normalized centrality value of all mapped residues. The centrality values are calculated from the residue interaction network of all chains given in the structure. |
+| MinMaxNormalizedComplexCentrality | Aggregated min-max-normalized centrality value of all mapped residues. The centrality values are calculated from the residue interaction network of all chains given in the structure. |
+| AbsoluteComplexCentralityWithNegative | Same as __AbsoluteComplexCentrality__, but the residue interaction networks include negative edges. |
+| LengthNormalizedComplexCentralityWithNegative | Same as __LengthNormalizedComplexCentrality__, but the residue interaction networks include negative edges. |
+| MinMaxNormalizedComplexCentralityWithNegative | Same as __MinMaxNormalizedComplexCentrality__, but the residue interaction networks include negative edges. |
+| Intra_SSBOND_Propensity | Propensity of mapped residue forming a cysteine-cysteine bond with a cysteine from the same chain. |
+| Inter_SSBOND_Propensity | Propensity of mapped residue forming a cysteine-cysteine bond with a cysteine from another chain. |
+| Intra_Link_Propensity | Propensity of mapped residue forming a covalent bond with a residue from the same chain. |
+| Inter_Link_Propensity | Propensity of mapped residue forming a covalent bond with a residue from another chain. |
+| CIS_Conformation_Propensity | Propensity of mapped residue having a peptide bond in cis conformation to the next residue. |
+| CIS_Follower_Propensity | Propensity of mapped residue having a peptide bond in cis conformation to the previous residue. |
+| Inter Chain Median KD | Aggregated median hydropathy value of all residues of the same chain closer than 10 angstroms of the mapped residue. |
+| Inter Chain Distance Weighted KD | Aggregated distance weighted hydropathy value of all residues of the same chain closer than 10 angstroms of the mapped residue. Distance weighted means that the hydropathy values got aggregated based on the distance to the mapped residue. |
+| Inter Chain Median RSA | Aggregated median relative solvent-accessible area of all residues of the same chain closer than 10 angstroms of the mapped residue. |
+| Inter Chain Distance Weighted RSA | Aggregated distance weighted relative solvent-accessible area of all residues of the same chain closer than 10 angstroms of the mapped residue. Distance weighted means that the RSA values got aggregated based on the distance to the mapped residue. |
+| Intra Chain Median KD | Aggregated median hydropathy value of all residues of another chain closer than 10 angstroms of the mapped residue. |
+| Intra Chain Distance Weighted KD | Aggregated distance weighted hydropathy value of all residues of another chain closer than 10 angstroms of the mapped residue. |
+| Intra Chain Median RSA | Aggregated median relative solvent-accessible area of all residues of another chain closer than 10 angstroms of the mapped residue. |
+| Intra Chain Distance Weighted RSA | Aggregated distance weighted relative solvent-accessible area of all residues of another chain closer than 10 angstroms of the mapped residue. |
+| [neighbor, short, long, ligand, ion, metal, Protein, DNA, RNA, Peptide] score | Aggregated sum of interaction scores over all edges of the mapped residue in the residue interaction network to specific interaction partners. Neighbor: both neighboring residues connected by the main chain. Short: non-neighbors that are closer than 6 positions in the sequence of the protein. Long: All residues that are not neighbors or short of the same chain. Ligand: any low-molecular-weight molecule in the structure. Ion: any non-metal ion. Metal: any metal ion. Protein: Any residue from another chain in the structure. DNA: any nucleic acid from a DNA chain in the structure. RNA: any nucleic acid from a RNA chain in the structure. Peptide: any residue from a non-protein peptide in the structure. |
+| [neighbor, short, long, ligand, ion, metal, Protein, DNA, RNA, Peptide] degree | Aggregated number of edges of the mapped residue in the residue interaction network to specific interaction partners. |
+| [neighbor, short, long, ligand, ion, metal, Protein, DNA, RNA, Peptide] H-bond score | Aggregated sum of H-bond scores over all edges of the mapped residue in the residue interaction network to specific interaction partners. |
