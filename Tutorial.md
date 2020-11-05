@@ -17,7 +17,7 @@ A simple example would be:
     Q9Q288	I3N	other
     Q9Q288	I3S	damaging
 
-StructMAn can also process whole proteins given by a file in fasta-format.
+**StructMAn can also process whole proteins given by a file in fasta-format.**
 
 ## Step 2: Running StructMAn
 
@@ -32,7 +32,7 @@ If you want to perform a simple run that takes only one line of a .smlf-file as 
 
      ./structman.py -i Q9Q288
 
-StructMAn is able to maintain once processed results in a local database. More info about this feature can be found [here](https://github.com/sanjaysrikakulam/structman/wiki/Database-mode)
+**StructMAn is able to maintain once processed results in a local database**. More info about this feature can be found [here](https://github.com/sanjaysrikakulam/structman/wiki/Database-mode)
 
 ## Step 3: Enjoying the Results
 
