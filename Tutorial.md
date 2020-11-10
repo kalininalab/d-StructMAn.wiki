@@ -32,7 +32,7 @@ If you want to perform a simple run that takes only one line of a .smlf-file as 
 
      ./structman.py -i Q9Q288
 
-**StructMAn is able to maintain once processed results in a local database**. More info about this feature can be found [here](https://github.com/sanjaysrikakulam/structman/wiki/Database-mode)
+
 
 ## Step 3: Enjoying the Results
 
@@ -41,3 +41,11 @@ There are two default output files:
 1. the [classification table](https://github.com/sanjaysrikakulam/structman/wiki/Classification-table) 
 2. the [statistics file](https://github.com/sanjaysrikakulam/structman/wiki/Statistics-file)
 3. the [feature table](https://github.com/sanjaysrikakulam/structman/wiki/Feature-Table)
+
+## Step 4: Advanced usage
+
+### Database mode  
+**StructMAn is able to maintain once processed results in a local database**. More info about this feature can be found [here](https://github.com/sanjaysrikakulam/structman/wiki/Database-mode)
+
+### Deploying local resources
+Most results provided by StructMAn are derived from structural information gained from the [PDB](https://www.rcsb.org/). Hence a local instance of it can significantly reduce the computation times of StructMAn. [Here](https://github.com/sanjaysrikakulam/structman/wiki/Local-resources) is explained how to create local resources.
