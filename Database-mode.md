@@ -12,3 +12,11 @@ Now, let's repeat the same examples using the database mode. Since the database 
 The first command now took exactly **14 minutes**. So the database mode comes with an overhead for unseen data. But now calling the second command:  
 `structman.py -i structman/input_data/p53_t140g.smlf -d`  
 Which returns after **16 seconds**. Showing that known data amortize well for the overhead of unseen data.
+  
+***
+For the unlikely case, one wants to empty the contents in the database, one can do so via:  
+`structman.py database reset`  
+If one wants to completely remove the database from the container, one has to call:  
+`structman.py database destroy`  
+After that one can recreate it, using:  
+`structman.py database create`  
