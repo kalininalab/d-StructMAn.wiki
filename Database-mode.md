@@ -4,7 +4,7 @@ The default configuration of StructMAn is the so-called _lite mode_. Alternative
 In the first example, we process _P53_ using the lite mode:  
 `structman.py -i P53_HUMAN`  
 The completion of this command took **10 minutes and 19 seconds**.  
-Subsequently, we want to process one specific mutation in P53, so we call:
+Subsequently, we want to process one specific mutation in P53, so we call:  
 `structman.py -i P53_HUMAN T140G`  
 This time StructMAn returns after **8 minutes and 45 seconds**.  
 Now, let's repeat the same examples using the database mode. Since the database mode is compatible with single-line inputs, we have to create two input files here: `p53.smlf` and `p53_t140g.smlf`, which contain the same input as given the two examples above using the lite mode with single-line inputs.  
