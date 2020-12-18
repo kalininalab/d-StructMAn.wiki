@@ -10,7 +10,7 @@ Those can also be isoform-specific:
 `P53_HUMAN`
 3. [Refseq-protein-ID](https://www.ncbi.nlm.nih.gov/books/NBK21091/table/ch18.T.refseq_accession_numbers_and_mole/?report=objectonly) (NP_), for example:  
 `NP_000537.3`
-4. [PDB-ID](https://www.rcsb.org/pages/help/advancedsearch/pdbIDs):[Chain-Id] (Enables using the amino acid sequence given by the backbone of any PDB structure as the input sequence. **This changes the format of the second column**), for example:  
+4. [PDB-ID](https://pdb101.rcsb.org/learn/guide-to-understanding-pdb-data/dealing-with-coordinates):[Chain-Id] (Enables using the amino acid sequence given by the backbone of any PDB structure as the input sequence. **This changes the format of the second column**), for example:  
 `4HJE:A`
 ### 2. Position column
 The position column has to be of the following format:  
