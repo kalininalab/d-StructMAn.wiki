@@ -1,4 +1,4 @@
-The statistics file is a tab separated file containing some basic statistics regarding each input file. Each row in the table represents a subset of queried positions, the subsets are based on the [Tag column](https://github.com/sanjaysrikakulam/structman/wiki/Simple-Mutation-List-Format-(.smlf)#4-tag-column) given in the input file. One extra row called `All` is always present and given the aggregated statistics for all given positions in the input file.
+The statistics file is a tab separated file containing some basic statistics regarding each input file. Each row in the table represents a subset of queried positions, the subsets are based on the [Tag column](https://github.com/kalininalab/d-StructMan/wiki/Simple-Mutation-List-Format-(.smlf)#4-tag-column) given in the input file. One extra row called `All` is always present and given the aggregated statistics for all given positions in the input file.
 The table has 6 columns:
 ### 1. Tag
 containing the name of tag defining the subset or `All`.

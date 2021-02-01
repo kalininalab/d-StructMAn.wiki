@@ -1,5 +1,5 @@
 ## Step 1: Input preparation
-The standard input format of StructMAn is called [simple mutation list format (.smlf)](https://github.com/sanjaysrikakulam/structman/wiki/Simple-Mutation-List-Format-(.smlf)). It is a tab or space separated text file format containing the proteomic positions to be mapped and analyzed by StructMAn.
+The standard input format of StructMAn is called [simple mutation list format (.smlf)](https://github.com/kalininalab/d-StructMan/wiki/Simple-Mutation-List-Format-(.smlf)). It is a tab or space separated text file format containing the proteomic positions to be mapped and analyzed by StructMAn.
 
 A simple example would be:
 
@@ -24,7 +24,7 @@ A simple example would be:
 StructMAn is a fully automated pipeline. Only one command is needed in order to process one input dataset:
 
      ./structman.py
-or, if the input file is not inside the [designated input folder](https://github.com/sanjaysrikakulam/structman/wiki/Input-and-Output-folder):
+or, if the input file is not inside the [designated input folder](https://github.com/kalininalab/d-StructMan/wiki/Input-and-Output-folder):
 
      ./structman.py -i [path to the input file]
 
@@ -36,16 +36,16 @@ If you want to perform a simple run that takes only one line of a .smlf-file as 
 
 ## Step 3: Enjoying the Results
 
-The results are written into the [designated output folder](https://github.com/sanjaysrikakulam/structman/wiki/Input-and-Output-folder).
+The results are written into the [designated output folder](https://github.com/kalininalab/d-StructMan/wiki/Input-and-Output-folder).
 There are two default output files:
-1. the [classification table](https://github.com/sanjaysrikakulam/structman/wiki/Classification-table) 
-2. the [statistics file](https://github.com/sanjaysrikakulam/structman/wiki/Statistics-file)
-3. the [feature table](https://github.com/sanjaysrikakulam/structman/wiki/Feature-Table)
+1. the [classification table](https://github.com/kalininalab/d-StructMan/wiki/Classification-table) 
+2. the [statistics file](https://github.com/kalininalab/d-StructMan/wiki/Statistics-file)
+3. the [feature table](https://github.com/kalininalab/d-StructMan/wiki/Feature-Table)
 
 ## Step 4: Advanced usage
 
 ### Database mode  
-**StructMAn is able to maintain once processed results in a local database**. More info about this feature can be found [here](https://github.com/sanjaysrikakulam/structman/wiki/Database-mode)
+**StructMAn is able to maintain once processed results in a local database**. More info about this feature can be found [here](https://github.com/kalininalab/d-StructMan/wiki/Database-mode)
 
 ### Deploying local resources
-Most results provided by StructMAn are derived from structural information gained from the [PDB](https://www.rcsb.org/). Hence a local instance of it can significantly reduce the computation times of StructMAn. [Here](https://github.com/sanjaysrikakulam/structman/wiki/Local-resources) is explained how to create local resources.
+Most results provided by StructMAn are derived from structural information gained from the [PDB](https://www.rcsb.org/). Hence a local instance of it can significantly reduce the computation times of StructMAn. [Here](https://github.com/kalininalab/d-StructMan/wiki/Local-resources) is explained how to create local resources.

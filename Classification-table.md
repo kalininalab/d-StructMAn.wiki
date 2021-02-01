@@ -10,7 +10,7 @@ The **classification table** is the main output file StructMAn produces. It is a
 | Position | Contains the number in the protein sequence of the queried position. |
 | Tags | Contains the tags given by the input file regarding the queried position. |
 | Weighted Surface/Core | Contains the annotation of whether the queried position lies on the solvent-accessible surface of the protein or in the solvent-unaccessible core of the protein, based on all mapped structures. |
-| Class | Contains the distance-based [structural classification](https://github.com/sanjaysrikakulam/structman/wiki/Structural-classification) of the queried position. |
+| Class | Contains the distance-based [structural classification](https://github.com/kalininalab/d-StructMan/wiki/Structural-classification) of the queried position. |
 | Simple Class | Contains a simplified version of the distance-based classification. |
 | RIN Class | Contains the residue interaction network (RIN) based classification. |
 | RIN Simple Class | Contains a simplified version of the RIN-based classification. |
