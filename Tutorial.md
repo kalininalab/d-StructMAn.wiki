@@ -1,5 +1,5 @@
 ## Step 1: Input preparation
-The standard input format of StructMAn is called [simple mutation list format (.smlf)](https://github.com/kalininalab/d-StructMan/wiki/Simple-Mutation-List-Format-(.smlf)). It is a tab or space separated text file format containing the proteomic positions to be mapped and analyzed by StructMAn.
+The standard input format of StructMAn is called [simple mutation list format (.smlf)](https://github.com/kalininalab/d-StructMAn/wiki/Simple-Mutation-List-Format). It is a tab or space separated text file format containing the proteomic positions to be mapped and analyzed by StructMAn.
 
 A simple example would be:
 
