@@ -28,7 +28,7 @@ or, if the input file is not inside the [designated input folder](https://github
 
      ./structman.py -i [path to the input file]
 
-If you want to perform a simple run that takes only one line of a .smlf-file as input, there is no need for creating a separate input file. Simply give the content of the input line instead of the path:
+If you want to perform a simple run that would take only one line of a .smlf-file as input, there is no need for creating a separate input file. Instead of giving a path to an input file, simply give the input with the '-i' flag:
 
      ./structman.py -i Q9Q288
 
