@@ -7,6 +7,11 @@ The functionalities of StructMan would be unthinkable without the structural inf
 One should prepare around 100Gb of storage size for the PDB.
 
 ## Residue Interaction Network Databank - RINdb
+Many aspects of the structural analysis performed by StructMAn are based on residue interaction network (RIN) representations of protein structures. Calculating them from a PDB structure is tedious. When using StructMAn a lot or on big datasets it can be advantageous to provide a database of precomputed RINs. Similar to the local instance of the PDB this database has to be stored in _structman/resources/_. It can be automatically generated using a local instance of the PDB as basis:  
+`./structman.py update rindb`  
+Both databases can also be generated at the same time:
+`./structman.py update pdb rindb`  
+**The calculation of the RINdb takes a lot of computational power, one should provide as many cores as possible. With 48 cores one should still expect one day of runtime.**
 
 # Licensed programs
 ## IUpred
