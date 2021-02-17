@@ -32,8 +32,8 @@ If you want to perform a simple run that would take only one line of a .smlf-fil
 
      ./structman.py -i Q9Q288
 
-
-
+StructMAn by default does not print anything to stdout. There are multiple levels of verbosity available by adding `--verbosity <1-4>` to the command. 
+ 
 ## Step 3: Enjoying the Results
 
 The results are written into the [designated output folder](https://github.com/kalininalab/d-StructMan/wiki/Input-and-Output-folder).
