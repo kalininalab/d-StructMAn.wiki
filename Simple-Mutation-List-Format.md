@@ -29,16 +29,20 @@ for example:
 `#effect:0.773`
 
 ### Example:
-    P03023	T329	other
-    TP03023
-    O88425		
-    P03023	T329E	damaging,#count:3
-    P03023	T329Q	damaging,#count:2
-    P03023	T329K	damaging,#count:4
-    P03023	T329R	other
-    Q9Q288	P1L	other
-    Q9Q288	P1H	other
-    Q9Q288	Q2	other
-    Q9Q288-2	I3L	other
-    Q9Q288-2	I3N	other
-    NP_056480	X13	damaging
+    P04637  annotate_whole_protein
+    P04637-3  annotate_isoform
+    Q96HA4 A31 annotate_specific_position
+    Q96HA4 P50 annotate_another_specific_position
+    Q96HA4 77 annotate_position_without_giving_amino_acid_type_also_possible
+    Q96HA4 P200V annotate_SNV
+    Q96HA4 P200A annotate_another_SNV
+    Q96HA4 200D also_possible
+    Q16637 P210_P241del deletion_example
+    P04439 S337_D338insGGEGVK insertion_example
+    P04637 R333_R337delinsKGKEK substitution_example
+    1JOO:A  PDB_style_input_annotates whole chain
+    1DPO:A M180 specific_position_PDB_style
+    1DPO:A V181_A SNVs_need_an_underscore_in_PDB_style
+    1DPO:A L188A this_annotates_position_188_with_insertion_code_A
+    1DPO:A L188A_A this_codes_the_SNV_of_lysine_position_188_with_insertion_code_A_to_alanine
+    1DPO:A G188_A this_codes_the_SNV_of_glycine_position_188_to_alanine
