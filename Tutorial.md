@@ -37,7 +37,7 @@ If you want to perform a simple run that would take only one line of a .smlf-fil
 
      structman -i Q9Q288
 
-StructMAn by default does not print anything to stdout. There are multiple levels of verbosity available by adding `--verbosity <1-4>` to the command. 
+There are multiple levels of verbosity available by adding `--verbosity <0-5>` to the command (default is level 1). 
  
 ## Step 3: Enjoying the Results
 
