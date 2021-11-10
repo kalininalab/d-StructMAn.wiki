@@ -8,4 +8,4 @@ Each of the major steps is described in more detail on their own page:
 * [Structure search](https://github.com/kalininalab/d-StructMan/wiki/Structure-search)
 * [Alignment](https://github.com/kalininalab/d-StructMan/wiki/Alignment)
 * [Structural analysis](https://github.com/kalininalab/d-StructMan/wiki/Structural-analysis)
-* [Structural classification](https://github.com/kalininalab/d-StructMan/wiki/Structural-classification)
+* [Results aggregation](https://github.com/kalininalab/d-StructMan/wiki/Results-aggregation)
