@@ -14,8 +14,8 @@ Both databases can also be generated at the same time:
 **The calculation of the RINdb takes a lot of computational power, one should provide as many cores as possible. With 48 cores one should still expect one day of runtime. The database requires around 35 Gb of disk space**  
 
 ## Protein sequence database - UNIPROT
-Protein identifier mapping and protein sequence retrieval utilizes services from [UNIPROT](https://www.uniprot.org/). A local instance can be generated. Therefor raw files has to be downloaded (provide **temporarily 100Gb** of disk space) and a SQL database is constructed out of it. **The database requires around 35Gb of disk space.**  
+Protein identifier mapping and protein sequence retrieval utilizes services from [UNIPROT](https://www.uniprot.org/). A local instance can be generated. Therefor raw files has to be downloaded (provide **temporarily 100Gb** of disk space) and a SQL database is constructed out of it. **The database requires around 50Gb of disk space.**  
 `structman update mapping_db`
 
-# Licensed programs
-Due to some licensing policies of third-party software, some features of StructMAn can only be accessed by providing such software from the user side.
+<# Licensed programs
+Due to some licensing policies of third-party software, some features of StructMAn can only be accessed by providing such software from the user side.>
