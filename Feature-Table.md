@@ -1,7 +1,9 @@
 The **feature table** is an additional file StructMAn produces. It is a tab-separated table file. Each row represents the computed results around one amino acid position of one queried protein. Compared to the [classification table](https://github.com/kalininalab/d-StructMan/wiki/Classification-table) it contains more specific results and values. The results listed in this table can be used to assist machine learning methods that focus on amino acids or point mutations. It can list results specific for queried amino acid positions as well as for queried point mutations. In the following, all its columns are explained:
 | Name | Description |
 | ---- | ----------- |
-| Protein (Uniprot-Ac or PDB-Id:Chain-Id) | The ID of the queried protein that contains the corresponding position. |
+| Input Protein ID | Protein identifier given by the input file. |
+| Primary Protein ID | Protein identifier used interally byt StructMAn. |
+| Uniprot-Ac | [Uniprot accession ID](https://www.uniprot.org/help/accession_numbers) of the query protein. |
 | WT Amino Acid | The one-letter amino acid type of the wildtype version of the query. |
 | Position | The position of the queried mutation in the sequence of the query. |
 | Mut Amino Acid | The one-letter amino acid type of the mutated version of the query. |
@@ -12,13 +14,17 @@ The **feature table** is an additional file StructMAn produces. It is a tab-sepa
 | RIN-based classification | The classification based on residue interaction networks. |
 | RIN-based simple classification | A simplified version of the RIN-based classification. |
 | Classification confidence | A confidence value for the classification based on how many structures went into the classification, the overall quality of these structures, and the consistency of the information from different structures. |
-| Structure location | The location of the queried position. Either on the __Surface__ of the protein or in the __Core__ of the protein. This is an aggregated result from analyzing the solvent access of all mapped residues. |
+| Weighted Location | Annotation of the structural location of the queried position regarding the solvent-accessible surface area. Either Surface, Buried or Core. |
+| Weighted Mainchain Location | Structural location of the queried position solely based on main chain atoms. |
+| Weighted Sidechain Location | Structural location of the queried position solely based on side chain atoms. |
+| RSA | Aggregated **R**elative **S**olvent-accessible **A**rea of the queried position. |
+| Mainchain RSA | Aggregated **R**elative **S**olvent-accessible **A**rea of the queried position solely based on main chain atoms. |
+| Sidechain RSA | Aggregated **R**elative **S**olvent-accessible **A**rea of the queried position solely based on side chain atoms. |
 | Amount of mapped structures | The number of structures the queried position could be mapped to. |
 | Secondary structure assignment | The aggregated secondary structure assignment obtained by a majority vote of the secondary structure assignments done by DSSP of all mapped residues. |
-| IUPred value | Aggregated disorder score by IUpred2a. |
+| IUPred value | Aggregated disorder score by IUpred3. |
 | Region structure type | Aggregated structure type: disordered region or globular region. |
 | Modres score | Aggregated score for the tendency of the queried position to get post-translationally modified. |
-| Modres probability | Propensity of all mapped residues being post-translationally modified. |
 | Phi | Aggregated phi angle. |
 | Psi | Aggregated psi angle. |
 | KD mean | The difference in Kyte-Doolittle (KD) hydropathy score of the wildtype residue and the mutated residue. |
@@ -55,13 +61,17 @@ The **feature table** is an additional file StructMAn produces. It is a tab-sepa
 | CIS_Conformation_Propensity | Propensity of mapped residue having a peptide bond in cis conformation to the next residue. |
 | CIS_Follower_Propensity | Propensity of mapped residue having a peptide bond in cis conformation to the previous residue. |
 | Inter Chain Median KD | Aggregated median hydropathy value of all residues of the same chain closer than 10 angstroms of the mapped residue. |
-| Inter Chain Distance Weighted KD | Aggregated distance weighted hydropathy value of all residues of the same chain closer than 10 angstroms of the mapped residue. Distance weighted means that the hydropathy values got aggregated based on the distance to the mapped residue. |
+| Inter Chain Distance Weighted KD | Aggregated distance-weighted hydropathy value of all residues of the same chain closer than 10 angstroms of the mapped residue. Distance-weighted means that the hydropathy values got aggregated based on the distance to the mapped residue. |
 | Inter Chain Median RSA | Aggregated median relative solvent-accessible area of all residues of the same chain closer than 10 angstroms of the mapped residue. |
-| Inter Chain Distance Weighted RSA | Aggregated distance weighted relative solvent-accessible area of all residues of the same chain closer than 10 angstroms of the mapped residue. Distance weighted means that the RSA values got aggregated based on the distance to the mapped residue. |
+| Inter Chain Distance Weighted RSA | Aggregated distance-weighted relative solvent-accessible area of all residues of the same chain closer than 10 angstroms of the mapped residue. Distance-weighted means that the RSA values got aggregated based on the distance to the mapped residue. |
 | Intra Chain Median KD | Aggregated median hydropathy value of all residues of another chain closer than 10 angstroms of the mapped residue. |
-| Intra Chain Distance Weighted KD | Aggregated distance weighted hydropathy value of all residues of another chain closer than 10 angstroms of the mapped residue. |
+| Intra Chain Distance Weighted KD | Aggregated distance-weighted hydropathy value of all residues of another chain closer than 10 angstroms of the mapped residue. |
 | Intra Chain Median RSA | Aggregated median relative solvent-accessible area of all residues of another chain closer than 10 angstroms of the mapped residue. |
-| Intra Chain Distance Weighted RSA | Aggregated distance weighted relative solvent-accessible area of all residues of another chain closer than 10 angstroms of the mapped residue. |
+| Intra Chain Distance Weighted RSA | Aggregated distance-weighted relative solvent-accessible area of all residues of another chain closer than 10 angstroms of the mapped residue. |
+| Inter Chain Interactions Median | Aggregated median score summarizing all non-covalent chemical bonds of the queried position to other residues of the same protein chain. |
+| Inter Chain Interactions Distance Weighted | Aggregated distance-weighted score summarizing all non-covalent chemical bonds of the queried position to other residues of the same protein chain. |
+| Intra Chain Interactions Median | Aggregated median score summarizing all non-covalent chemical bonds of the queried position to other molecules not belonging the same protein chain. |
+| Intra Chain Interactions Distance Weighted | Aggregated distance-weighted score summarizing all non-covalent chemical bonds of the queried position to other molecules not belonging the same protein chain. |
 | [neighbor, short, long, ligand, ion, metal, Protein, DNA, RNA, Peptide] score | Aggregated sum of interaction scores over all edges of the mapped residue in the residue interaction network to specific interaction partners. Neighbor: both neighboring residues connected by the main chain. Short: non-neighbors that are closer than 6 positions in the sequence of the protein. Long: All residues that are not neighbors or short of the same chain. Ligand: any low-molecular-weight molecule in the structure. Ion: any non-metal ion. Metal: any metal ion. Protein: Any residue from another chain in the structure. DNA: any nucleic acid from a DNA chain in the structure. RNA: any nucleic acid from a RNA chain in the structure. Peptide: any residue from a non-protein peptide in the structure. |
 | [neighbor, short, long, ligand, ion, metal, Protein, DNA, RNA, Peptide] degree | Aggregated number of edges of the mapped residue in the residue interaction network to specific interaction partners. |
 | [neighbor, short, long, ligand, ion, metal, Protein, DNA, RNA, Peptide] H-bond score | Aggregated sum of H-bond scores over all edges of the mapped residue in the residue interaction network to specific interaction partners. |
