@@ -26,10 +26,11 @@ Examples would look like:
 
 ## Step 2: Running StructMAn
 
-StructMAn is a fully automated pipeline. Only one command is needed in order to process one input dataset:
+StructMAn is a fully automated pipeline. Only one command is needed in order to process one input dataset placed in the [designated input folder](https://github.com/kalininalab/d-StructMan/wiki/Input-and-Output-folder):
 
      structman
-or, if the input file is not inside the [designated input folder](https://github.com/kalininalab/d-StructMan/wiki/Input-and-Output-folder):
+
+or, if the input file is not in that folder:
 
      structman -i [path to the input file]
 
