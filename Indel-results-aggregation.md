@@ -4,7 +4,7 @@ Similar to the [results aggregation](https://github.com/kalininalab/d-StructMAn/
 
 ## Indel region aggregation
 
-Position result aggregation can directly performed on regions that are changed by an indel. The exact way how this technique is applied depends on the type of indel. Generally, we have to in-silico mutate the wildtype sequence of the corresponding protein and process the mutant sequence as input to the StructMAn pipeline.
+Position result aggregation can be directly performed on regions that are changed by an indel. The exact way how this technique is applied depends on the type of indel. Generally, we have to in-silico mutate the wildtype sequence of the corresponding protein and process the mutant sequence as input to the StructMAn pipeline.
 
 ### Deletions
 
