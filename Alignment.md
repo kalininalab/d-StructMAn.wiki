@@ -7,4 +7,4 @@ We use the [Biopython implementation of the Needleman-Wunsch pairwise alignment 
 ### Alignment quality scores  
 For the comparison and aggregation of results from different annotated protein structures, alignment quality criteria are very useful.
 1. We calculate the **coverage** as the amount of **positions** of the input protein sequence that are **not aligned to a gap divided by** the sequence **length of given protein**.
-2. We calculate the **sequenc identity** as the number of **identically matched amino acids** in the alignment **divided by the sequence length of the annotated structure**.
+2. We calculate the **sequence identity** as the number of **identically matched amino acids** in the alignment **divided by the sequence length of the annotated structure**.
