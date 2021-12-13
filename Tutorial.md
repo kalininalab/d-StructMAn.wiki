@@ -17,8 +17,8 @@ Examples would look like:
     1JOO:A  PDB_style_input_annotates whole chain
     1DPO:A M180 specific_position_PDB_style
     1DPO:A V181_A SNVs_need_an_underscore_in_PDB_style
-    1DPO:A L188A this_annotates_position_188_with_insertion_code_A
-    1DPO:A L188A_A this_codes_the_SNV_of_lysine_position_188_with_insertion_code_A_to_alanine
+    1DPO:A K188A this_annotates_position_188_with_insertion_code_A
+    1DPO:A K188A_A this_codes_the_SNV_of_lysine_position_188_with_insertion_code_A_to_alanine
     1DPO:A G188_A this_codes_the_SNV_of_glycine_position_188_to_alanine
 
 
